@@ -1,0 +1,719 @@
+[
+  {
+    "round": "Round 9268",
+    "round_number": 9268,
+    "block": "Block 926800",
+    "draw_number": "34887779",
+    "winning_numbers": "8",
+    "total_payout": "2832 sats paid",
+    "prize_pool": "82548 sats",
+    "hash": "0000000000000000000186c0b2c765220ffa575b416b3da2654834d8f87ac779",
+    "winners": [
+      {
+        "tier": "3-Match 43783779",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "354 sats",
+        "winning_digits": "43783[779]",
+        "full_winning_number": "43783779"
+      },
+      {
+        "tier": "3-Match 09896779",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "354 sats",
+        "winning_digits": "09896[779]",
+        "full_winning_number": "09896779"
+      },
+      {
+        "tier": "3-Match 30653779",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "354 sats",
+        "winning_digits": "30653[779]",
+        "full_winning_number": "30653779"
+      },
+      {
+        "tier": "3-Match 06643779",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "354 sats",
+        "winning_digits": "06643[779]",
+        "full_winning_number": "06643779"
+      },
+      {
+        "tier": "3-Match 52404779",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "354 sats",
+        "winning_digits": "52404[779]",
+        "full_winning_number": "52404779"
+      },
+      {
+        "tier": "3-Match 20844779",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "354 sats",
+        "winning_digits": "20844[779]",
+        "full_winning_number": "20844779"
+      },
+      {
+        "tier": "3-Match 63685779",
+        "address": "di***@bitrefill.me",
+        "amount": "354 sats",
+        "winning_digits": "63685[779]",
+        "full_winning_number": "63685779"
+      },
+      {
+        "tier": "3-Match 25360779",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "354 sats",
+        "winning_digits": "25360[779]",
+        "full_winning_number": "25360779"
+      }
+    ],
+    "scraped_at": "2025-12-07T17:38:11.142675"
+  },
+  {
+    "round": "Round 9267",
+    "round_number": 9267,
+    "block": "Block 926700",
+    "draw_number": "77628607",
+    "winning_numbers": "7",
+    "total_payout": "7354 sats paid",
+    "prize_pool": "85562 sats",
+    "hash": "00000000000000000000b50efe2e66c2dd98a981564e48f5c9677628e6ad07dd",
+    "winners": [
+      {
+        "tier": "4-Match 47178607",
+        "address": "vd***vw@coinos.io",
+        "amount": "4414 sats",
+        "winning_digits": "4717[8607]",
+        "full_winning_number": "47178607"
+      },
+      {
+        "tier": "3-Match 02743607",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "490 sats",
+        "winning_digits": "02743[607]",
+        "full_winning_number": "02743607"
+      },
+      {
+        "tier": "3-Match 31094607",
+        "address": "ba***xx@speed.app",
+        "amount": "490 sats",
+        "winning_digits": "31094[607]",
+        "full_winning_number": "31094607"
+      },
+      {
+        "tier": "3-Match 04550607",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "490 sats",
+        "winning_digits": "04550[607]",
+        "full_winning_number": "04550607"
+      },
+      {
+        "tier": "3-Match 59161607",
+        "address": "di***@bitrefill.me",
+        "amount": "490 sats",
+        "winning_digits": "59161[607]",
+        "full_winning_number": "59161607"
+      },
+      {
+        "tier": "3-Match 11152607",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "490 sats",
+        "winning_digits": "11152[607]",
+        "full_winning_number": "11152607"
+      },
+      {
+        "tier": "3-Match 90066607",
+        "address": "ba***xx@speed.app",
+        "amount": "490 sats",
+        "winning_digits": "90066[607]",
+        "full_winning_number": "90066607"
+      }
+    ],
+    "scraped_at": "2025-12-07T17:38:11.142675"
+  },
+  {
+    "round": "Round 9266",
+    "round_number": 9266,
+    "block": "Block 926600",
+    "draw_number": "08891614",
+    "winning_numbers": "1",
+    "total_payout": "2850 sats paid",
+    "prize_pool": "82875 sats",
+    "hash": "000000000000000000018064077a6ccd68cd7dee5a1c6585e92108b8e9e161e4",
+    "winners": [
+      {
+        "tier": "3-Match 93816614",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "2850 sats",
+        "winning_digits": "93816[614]",
+        "full_winning_number": "93816614"
+      }
+    ],
+    "scraped_at": "2025-12-07T17:38:11.142675"
+  },
+  {
+    "round": "Round 9265",
+    "round_number": 9265,
+    "block": "Block 926500",
+    "draw_number": "96641483",
+    "winning_numbers": "0",
+    "total_payout": "0 sats paid",
+    "prize_pool": "78882 sats",
+    "hash": "00000000000000000000c1b1b8e3567b2abe4af7537d7a9c196e6a41c4dea8e3",
+    "winners": [],
+    "scraped_at": "2025-12-07T17:38:11.142675"
+  },
+  {
+    "round": "Round 9264",
+    "round_number": 9264,
+    "block": "Block 926400",
+    "draw_number": "72242769",
+    "winning_numbers": "7",
+    "total_payout": "2793 sats paid",
+    "prize_pool": "81262 sats",
+    "hash": "00000000000000000001429bcb99ad251de773b0c5e513c1eb722e42ca7b6a9e",
+    "winners": [
+      {
+        "tier": "3-Match 49831769",
+        "address": "di***@bitrefill.me",
+        "amount": "399 sats",
+        "winning_digits": "49831[769]",
+        "full_winning_number": "49831769"
+      },
+      {
+        "tier": "3-Match 41140769",
+        "address": "di***@bitrefill.me",
+        "amount": "399 sats",
+        "winning_digits": "41140[769]",
+        "full_winning_number": "41140769"
+      },
+      {
+        "tier": "3-Match 90581769",
+        "address": "di***@bitrefill.me",
+        "amount": "399 sats",
+        "winning_digits": "90581[769]",
+        "full_winning_number": "90581769"
+      },
+      {
+        "tier": "3-Match 55060769",
+        "address": "di***@bitrefill.me",
+        "amount": "399 sats",
+        "winning_digits": "55060[769]",
+        "full_winning_number": "55060769"
+      },
+      {
+        "tier": "3-Match 09800769",
+        "address": "di***@bitrefill.me",
+        "amount": "399 sats",
+        "winning_digits": "09800[769]",
+        "full_winning_number": "09800769"
+      },
+      {
+        "tier": "3-Match 24008769",
+        "address": "di***@bitrefill.me",
+        "amount": "399 sats",
+        "winning_digits": "24008[769]",
+        "full_winning_number": "24008769"
+      },
+      {
+        "tier": "3-Match 56855769",
+        "address": "di***@bitrefill.me",
+        "amount": "399 sats",
+        "winning_digits": "56855[769]",
+        "full_winning_number": "56855769"
+      }
+    ],
+    "scraped_at": "2025-12-07T17:38:11.142675"
+  },
+  {
+    "round": "Round 9263",
+    "round_number": 9263,
+    "block": "Block 926300",
+    "draw_number": "35801615",
+    "winning_numbers": "18",
+    "total_payout": "7382 sats paid",
+    "prize_pool": "86062 sats",
+    "hash": "000000000000000000009b12a54bda99fbd401861000336b0c8c43b58016f1f5",
+    "winners": [
+      {
+        "tier": "4-Match 34151615",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "2219 sats",
+        "winning_digits": "3415[1615]",
+        "full_winning_number": "34151615"
+      },
+      {
+        "tier": "4-Match 88671615",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "2219 sats",
+        "winning_digits": "8867[1615]",
+        "full_winning_number": "88671615"
+      },
+      {
+        "tier": "3-Match 50819615",
+        "address": "sa***to@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "50819[615]",
+        "full_winning_number": "50819615"
+      },
+      {
+        "tier": "3-Match 42383615",
+        "address": "sa***to@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "42383[615]",
+        "full_winning_number": "42383615"
+      },
+      {
+        "tier": "3-Match 11045615",
+        "address": "sa***to@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "11045[615]",
+        "full_winning_number": "11045615"
+      },
+      {
+        "tier": "3-Match 86566615",
+        "address": "sa***to@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "86566[615]",
+        "full_winning_number": "86566615"
+      },
+      {
+        "tier": "3-Match 49106615",
+        "address": "sa***to@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "49106[615]",
+        "full_winning_number": "49106615"
+      },
+      {
+        "tier": "3-Match 09942615",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "09942[615]",
+        "full_winning_number": "09942615"
+      },
+      {
+        "tier": "3-Match 43780615",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "43780[615]",
+        "full_winning_number": "43780615"
+      },
+      {
+        "tier": "3-Match 08513615",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "08513[615]",
+        "full_winning_number": "08513615"
+      },
+      {
+        "tier": "3-Match 76317615",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "76317[615]",
+        "full_winning_number": "76317615"
+      },
+      {
+        "tier": "3-Match 41446615",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "41446[615]",
+        "full_winning_number": "41446615"
+      },
+      {
+        "tier": "3-Match 07762615",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "07762[615]",
+        "full_winning_number": "07762615"
+      },
+      {
+        "tier": "3-Match 27434615",
+        "address": "sa***to@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "27434[615]",
+        "full_winning_number": "27434615"
+      },
+      {
+        "tier": "3-Match 64076615",
+        "address": "ba***xx@speed.app",
+        "amount": "184 sats",
+        "winning_digits": "64076[615]",
+        "full_winning_number": "64076615"
+      },
+      {
+        "tier": "3-Match 63933615",
+        "address": "0x***42@btip.nl",
+        "amount": "184 sats",
+        "winning_digits": "63933[615]",
+        "full_winning_number": "63933615"
+      },
+      {
+        "tier": "3-Match 11719615",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "11719[615]",
+        "full_winning_number": "11719615"
+      },
+      {
+        "tier": "3-Match 62583615",
+        "address": "sa***to@walletofsatoshi.com",
+        "amount": "184 sats",
+        "winning_digits": "62583[615]",
+        "full_winning_number": "62583615"
+      }
+    ],
+    "scraped_at": "2025-12-07T17:38:11.144915"
+  },
+  {
+    "round": "Round 9262",
+    "round_number": 9262,
+    "block": "Block 926200",
+    "draw_number": "05007246",
+    "winning_numbers": "2",
+    "total_payout": "2582 sats paid",
+    "prize_pool": "75120 sats",
+    "hash": "00000000000000000001b593eceeaba27701b97051c8d7bf7ec0500a72b4a6fe",
+    "winners": [
+      {
+        "tier": "3-Match 53272246",
+        "address": "di***@bitrefill.me",
+        "amount": "1291 sats",
+        "winning_digits": "53272[246]",
+        "full_winning_number": "53272246"
+      },
+      {
+        "tier": "3-Match 74983246",
+        "address": "te***41@walletofsatoshi.com",
+        "amount": "1291 sats",
+        "winning_digits": "74983[246]",
+        "full_winning_number": "74983246"
+      }
+    ],
+    "scraped_at": "2025-12-07T17:38:11.144915"
+  },
+  {
+    "round": "Round 9261",
+    "round_number": 9261,
+    "block": "Block 926100",
+    "draw_number": "55773559",
+    "winning_numbers": "27",
+    "total_payout": "6989 sats paid",
+    "prize_pool": "81718 sats",
+    "hash": "0000000000000000000054687cc552674f36613fca7a862ed9846557f735a5f9",
+    "winners": [
+      {
+        "tier": "4-Match 62933559",
+        "address": "0x***42@btip.nl",
+        "amount": "2107 sats",
+        "winning_digits": "6293[3559]",
+        "full_winning_number": "62933559"
+      },
+      {
+        "tier": "4-Match 00003559",
+        "address": "vr***tc@walletofsatoshi.com",
+        "amount": "2107 sats",
+        "winning_digits": "0000[3559]",
+        "full_winning_number": "00003559"
+      },
+      {
+        "tier": "3-Match 00004559",
+        "address": "vr***tc@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "00004[559]",
+        "full_winning_number": "00004559"
+      },
+      {
+        "tier": "3-Match 00005559",
+        "address": "vr***tc@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "00005[559]",
+        "full_winning_number": "00005559"
+      },
+      {
+        "tier": "3-Match 00006559",
+        "address": "vr***tc@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "00006[559]",
+        "full_winning_number": "00006559"
+      },
+      {
+        "tier": "3-Match 00007559",
+        "address": "vr***tc@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "00007[559]",
+        "full_winning_number": "00007559"
+      },
+      {
+        "tier": "3-Match 00008559",
+        "address": "vr***tc@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "00008[559]",
+        "full_winning_number": "00008559"
+      },
+      {
+        "tier": "3-Match 00009559",
+        "address": "vr***tc@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "00009[559]",
+        "full_winning_number": "00009559"
+      },
+      {
+        "tier": "3-Match 56045559",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "56045[559]",
+        "full_winning_number": "56045559"
+      },
+      {
+        "tier": "3-Match 84234559",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "84234[559]",
+        "full_winning_number": "84234559"
+      },
+      {
+        "tier": "3-Match 31858559",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "31858[559]",
+        "full_winning_number": "31858559"
+      },
+      {
+        "tier": "3-Match 39789559",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "39789[559]",
+        "full_winning_number": "39789559"
+      },
+      {
+        "tier": "3-Match 50141559",
+        "address": "ba***xx@speed.app",
+        "amount": "111 sats",
+        "winning_digits": "50141[559]",
+        "full_winning_number": "50141559"
+      },
+      {
+        "tier": "3-Match 37179559",
+        "address": "ba***xx@speed.app",
+        "amount": "111 sats",
+        "winning_digits": "37179[559]",
+        "full_winning_number": "37179559"
+      },
+      {
+        "tier": "3-Match 20537559",
+        "address": "ba***xx@speed.app",
+        "amount": "111 sats",
+        "winning_digits": "20537[559]",
+        "full_winning_number": "20537559"
+      },
+      {
+        "tier": "3-Match 68156559",
+        "address": "di***@bitrefill.me",
+        "amount": "111 sats",
+        "winning_digits": "68156[559]",
+        "full_winning_number": "68156559"
+      },
+      {
+        "tier": "3-Match 49728559",
+        "address": "di***@bitrefill.me",
+        "amount": "111 sats",
+        "winning_digits": "49728[559]",
+        "full_winning_number": "49728559"
+      },
+      {
+        "tier": "3-Match 68190559",
+        "address": "di***@bitrefill.me",
+        "amount": "111 sats",
+        "winning_digits": "68190[559]",
+        "full_winning_number": "68190559"
+      },
+      {
+        "tier": "3-Match 44789559",
+        "address": "di***@bitrefill.me",
+        "amount": "111 sats",
+        "winning_digits": "44789[559]",
+        "full_winning_number": "44789559"
+      },
+      {
+        "tier": "3-Match 76684559",
+        "address": "di***@bitrefill.me",
+        "amount": "111 sats",
+        "winning_digits": "76684[559]",
+        "full_winning_number": "76684559"
+      },
+      {
+        "tier": "3-Match 00000559",
+        "address": "vr***tc@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "00000[559]",
+        "full_winning_number": "00000559"
+      },
+      {
+        "tier": "3-Match 60115559",
+        "address": "sn***57@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "60115[559]",
+        "full_winning_number": "60115559"
+      },
+      {
+        "tier": "3-Match 46370559",
+        "address": "ba***xx@speed.app",
+        "amount": "111 sats",
+        "winning_digits": "46370[559]",
+        "full_winning_number": "46370559"
+      },
+      {
+        "tier": "3-Match 40989559",
+        "address": "mj***85@zbd.gg",
+        "amount": "111 sats",
+        "winning_digits": "40989[559]",
+        "full_winning_number": "40989559"
+      },
+      {
+        "tier": "3-Match 00001559",
+        "address": "vr***tc@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "00001[559]",
+        "full_winning_number": "00001559"
+      },
+      {
+        "tier": "3-Match 81952559",
+        "address": "di***@bitrefill.me",
+        "amount": "111 sats",
+        "winning_digits": "81952[559]",
+        "full_winning_number": "81952559"
+      },
+      {
+        "tier": "3-Match 00002559",
+        "address": "vr***tc@walletofsatoshi.com",
+        "amount": "111 sats",
+        "winning_digits": "00002[559]",
+        "full_winning_number": "00002559"
+      }
+    ],
+    "scraped_at": "2025-12-07T17:38:11.145679"
+  },
+  {
+    "round": "Round 9260",
+    "round_number": 9260,
+    "block": "Block 926000",
+    "draw_number": "43969445",
+    "winning_numbers": "7",
+    "total_payout": "5573 sats paid",
+    "prize_pool": "64896 sats",
+    "hash": "000000000000000000005d2585a7c63420e771bd8451401b43f9a694bcfb45bc",
+    "winners": [
+      {
+        "tier": "4-Match 65709445",
+        "address": "di***@bitrefill.me",
+        "amount": "3347 sats",
+        "winning_digits": "6570[9445]",
+        "full_winning_number": "65709445"
+      },
+      {
+        "tier": "3-Match 62952445",
+        "address": "ba***xx@speed.app",
+        "amount": "371 sats",
+        "winning_digits": "62952[445]",
+        "full_winning_number": "62952445"
+      },
+      {
+        "tier": "3-Match 75834445",
+        "address": "di***@bitrefill.me",
+        "amount": "371 sats",
+        "winning_digits": "75834[445]",
+        "full_winning_number": "75834445"
+      },
+      {
+        "tier": "3-Match 85864445",
+        "address": "ba***xx@speed.app",
+        "amount": "371 sats",
+        "winning_digits": "85864[445]",
+        "full_winning_number": "85864445"
+      },
+      {
+        "tier": "3-Match 97225445",
+        "address": "ba***xx@speed.app",
+        "amount": "371 sats",
+        "winning_digits": "97225[445]",
+        "full_winning_number": "97225445"
+      },
+      {
+        "tier": "3-Match 99693445",
+        "address": "di***@bitrefill.me",
+        "amount": "371 sats",
+        "winning_digits": "99693[445]",
+        "full_winning_number": "99693445"
+      },
+      {
+        "tier": "3-Match 10207445",
+        "address": "bi***ia@walletofsatoshi.com",
+        "amount": "371 sats",
+        "winning_digits": "10207[445]",
+        "full_winning_number": "10207445"
+      }
+    ],
+    "scraped_at": "2025-12-07T17:38:11.145679"
+  },
+  {
+    "round": "Round 9259",
+    "round_number": 9259,
+    "block": "Block 925900",
+    "draw_number": "38509086",
+    "winning_numbers": "7",
+    "total_payout": "2114 sats paid",
+    "prize_pool": "61645 sats",
+    "hash": "0000000000000000000168a4bdf9fc486f79ecfe20523f1c151393c85e090a86",
+    "winners": [
+      {
+        "tier": "3-Match 02480086",
+        "address": "di***@bitrefill.me",
+        "amount": "302 sats",
+        "winning_digits": "02480[086]",
+        "full_winning_number": "02480086"
+      },
+      {
+        "tier": "3-Match 32550086",
+        "address": "di***@bitrefill.me",
+        "amount": "302 sats",
+        "winning_digits": "32550[086]",
+        "full_winning_number": "32550086"
+      },
+      {
+        "tier": "3-Match 80766086",
+        "address": "di***@bitrefill.me",
+        "amount": "302 sats",
+        "winning_digits": "80766[086]",
+        "full_winning_number": "80766086"
+      },
+      {
+        "tier": "3-Match 99343086",
+        "address": "di***@bitrefill.me",
+        "amount": "302 sats",
+        "winning_digits": "99343[086]",
+        "full_winning_number": "99343086"
+      },
+      {
+        "tier": "3-Match 98554086",
+        "address": "ba***xx@speed.app",
+        "amount": "302 sats",
+        "winning_digits": "98554[086]",
+        "full_winning_number": "98554086"
+      },
+      {
+        "tier": "3-Match 54778086",
+        "address": "mj***85@zbd.gg",
+        "amount": "302 sats",
+        "winning_digits": "54778[086]",
+        "full_winning_number": "54778086"
+      },
+      {
+        "tier": "3-Match 98241086",
+        "address": "bi***ia@walletofsatoshi.com",
+        "amount": "302 sats",
+        "winning_digits": "98241[086]",
+        "full_winning_number": "98241086"
+      }
+    ],
+    "scraped_at": "2025-12-07T17:38:11.145679"
+  }
+]
