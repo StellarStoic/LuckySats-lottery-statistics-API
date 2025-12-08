@@ -35,7 +35,8 @@ async def root():
     """API root endpoint"""
     return {
         "message": "Lottery Results API",
-        "version": "1.0.0",
+        "version": "1.0.1",
+        "stats_source": "Data softly scraped from playtdt.com",
         "endpoints": {
             "latest": "/api/latest",
             "round": "/api/round/{round_number}",
@@ -46,11 +47,12 @@ async def root():
 
 @app.get("/api/latest")
 async def get_latest():
-    """Get the latest lottery round"""
+    """Get the latest 21 lottery rounds"""
     data = load_lottery_data()
     if not data:
         raise HTTPException(status_code=404, detail="No data available")
-    return data[0]
+    # Return last 21 rounds (or fewer if less data exists)
+    return data[:21]
 
 @app.get("/api/round/{round_number}")
 async def get_round(round_number: int):
@@ -62,51 +64,63 @@ async def get_round(round_number: int):
     raise HTTPException(status_code=404, detail=f"Round {round_number} not found")
 
 @app.get("/api/all")
-async def get_all(limit: Optional[int] = None, offset: Optional[int] = 0):
-    """Get all rounds with optional pagination"""
+async def get_all(limit: Optional[int] = 50, offset: Optional[int] = 0):
+    """Get all rounds with optional pagination - limited to 50 by default"""
     data = load_lottery_data()
     if limit:
         end_idx = offset + limit
         return data[offset:end_idx]
-    return data[offset:]
+    # If no limit specified, return empty or limited data
+    return data[:50]  # Safety limit
+
+def load_overview_stats(filename='/home/lotteryAPI/overview_stats.json'):
+    """Load overview statistics from JSON file"""
+    if os.path.exists(filename):
+        try:
+            with open(filename, 'r', encoding='utf-8') as f:
+                return json.load(f)
+        except Exception as e:
+            print(f"Error loading overview stats: {e}")
+            return {}
+    return {}
 
 @app.get("/api/stats")
 async def get_stats():
-    """Get statistics about the lottery data"""
-    data = load_lottery_data()
-    print(f"DEBUG: Loaded {len(data)} rounds")
-    if not data:
-        return {"total_rounds": 0}
+    """Get overview statistics from scraped data with calculated average payout"""
+    overview_stats = load_overview_stats()
     
-    total_winning_numbers = 0
-    for round_data in data:
-        winning_num = round_data.get('winning_numbers', 0)
-        # Convert to int if it's a string
-        if isinstance(winning_num, str):
-            try:
-                winning_num = int(winning_num)
-            except ValueError:
-                winning_num = 0
-        total_winning_numbers += winning_num
+    if not overview_stats:
+        # Fallback to calculated stats if no scraped data
+        return {"message": "No overview statistics available"}
     
-    total_payout = sum(
-        int(re.search(r'\d+', round_data.get('total_payout', '0')).group())
-        for round_data in data
-    )
+    # Load lottery data to calculate average payout for last 21 rounds
+    lottery_data = load_lottery_data()
     
-    # Calculate averages
-    average_winning_numbers = total_winning_numbers / len(data) if data else 0
-    average_payout = total_payout / len(data) if data else 0
+    # Calculate average payout for last 21 rounds (or fewer if less data exists)
+    last_21_rounds = lottery_data[:21] if len(lottery_data) >= 21 else lottery_data
     
+    total_payout_last_21 = 0
+    for round_data in last_21_rounds:
+        payout_text = round_data.get('total_payout', '0 sats paid')
+        # Extract numeric value from "XXXX sats paid" format
+        payout_match = re.search(r'(\d+)\s*sats?\s*paid', payout_text, re.IGNORECASE)
+        if payout_match:
+            total_payout_last_21 += int(payout_match.group(1))
+    
+    average_payout_last_21 = round(total_payout_last_21 / len(last_21_rounds), 2) if last_21_rounds else 0
+    
+    # Map the scraped stats to your API response format
     return {
-        "total_rounds": len(data),
-        "latest_round": data[0].get('round_number') if data else 0,
-        "oldest_round": data[-1].get('round_number') if data else 0,
-        "total_winning_numbers": total_winning_numbers,
-        "average_winning_numbers_per_round": round(average_winning_numbers, 2),
-        "total_payout_sats": total_payout,
-        "average_payout_per_round": round(average_payout, 2),
-        "last_updated": data[0].get('scraped_at') if data else None
+        "total_rounds": overview_stats.get('total_rounds', '0'),
+        "total_bets": overview_stats.get('total_bets', '0'),
+        "total_winners": overview_stats.get('total_winners', '0'),
+        "total_paid_sats": overview_stats.get('total_paid', '0'),
+        "current_round": overview_stats.get('current_round', '0'),
+        "current_prize_pool": overview_stats.get('current_jackpot', '0'),
+        "average_payout_last_21_rounds": average_payout_last_21,
+        "rounds_used_for_average": len(last_21_rounds),
+        "source": "playtdt.com/stats",
+        "last_updated": datetime.now().isoformat()
     }
 
 @app.get("/api/search")

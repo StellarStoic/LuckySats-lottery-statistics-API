@@ -63,7 +63,7 @@ python lotteryresultsscraper.py test
 ```
 
 ### API Configuration [1]
-The API runs on port 8000 by default and serves data from `draws_data.json`.
+The API runs on port 8000 by default and serves data from `draws_data.json` and `overview_stats.json`.
 
 ## Usage
 
@@ -90,7 +90,7 @@ sudo systemctl start lottery-api
 | Endpoint | Method | Description |
 |----------|--------|-------------|
 | `/` | GET | API information and available endpoints |
-| `/api/latest` | GET | Get the latest lottery round |
+| `/api/latest` | GET | Get the last 21 lottery rounds |
 | `/api/all` | GET | Get all rounds (with optional pagination) |
 | `/api/round/{number}` | GET | Get specific round by number |
 | `/api/stats` | GET | Get statistics about lottery data |
@@ -117,14 +117,16 @@ sudo systemctl start lottery-api
 **Statistics:**
 ```json
 {
-  "total_rounds": 15,
-  "latest_round": 9268,
-  "oldest_round": 9254,
-  "total_winning_numbers": 105,
-  "average_winning_numbers_per_round": 7.0,
-  "total_payout_sats": 68903,
-  "average_payout_per_round": 4593.53,
-  "last_updated": "2025-12-07T14:12:00.669130"
+  "total_rounds": "170",
+  "total_bets": "1944",
+  "total_winners": "998",
+  "total_paid_sats": "886692",
+  "current_round": "9271",
+  "current_prize_pool": "85026",
+  "average_payout_last_21_rounds": 4663.41,
+  "rounds_used_for_average": 17,
+  "source": "playtdt.com/stats",
+  "last_updated": "2025-12-08T21:56:45.382791"
 }
 ```
 

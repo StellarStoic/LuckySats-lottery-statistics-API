@@ -353,6 +353,19 @@ def scrape_stats_page_winners():
         
         soup = BeautifulSoup(response.content, 'html.parser')
         
+        # Scrape overview stats
+        overview_stats = {}
+        overview_div = soup.find('div', class_='overview-stats')
+        if overview_div:
+            overview_cards = overview_div.find_all('div', class_='overview-card')
+            for card in overview_cards:
+                number_elem = card.find('span', class_='overview-number')
+                label_elem = card.find('div', class_='overview-label')
+                if number_elem and label_elem:
+                    stat_id = number_elem.get('id', '').replace('-', '_')
+                    stat_value = number_elem.text.strip()
+                    overview_stats[stat_id] = stat_value
+        
         # Find all draw-winner-item elements
         draw_winner_items = soup.find_all('div', class_='draw-winner-item')
         print(f"Found {len(draw_winner_items)} draw winner items on stats page")
@@ -494,11 +507,14 @@ def scrape_stats_page_winners():
                 print(f"  Error processing winner item: {e}")
                 continue
         
-        return winners_by_round
+        return {
+            'overview_stats': overview_stats,
+            'winners_by_round': winners_by_round
+        }
         
     except Exception as e:
         print(f"Error scraping stats page: {e}")
-        return {}
+        return {'overview_stats': {}, 'winners_by_round': {}}
 
 def merge_draw_data(main_page_draws, stats_winners):
     """Merge main page data with winner details from stats page"""
@@ -537,7 +553,14 @@ def main(wait_for_block=True):
     print("LOTTERY SCRAPER STARTED")
     print(f"Time: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     print("=" * 60)
+
+    # Load existing data
+    existing_data = load_existing_data(filename)
+    print(f"\nLoaded {len(existing_data)} existing rounds")
     
+    # Get existing round numbers
+    existing_rounds = {item['round_number'] for item in existing_data if 'round_number' in item}
+        
     # Wait for next 100th block if enabled
     if wait_for_block:
         if not wait_for_next_100th_block(wait_for_block):
@@ -551,17 +574,20 @@ def main(wait_for_block=True):
     else:
         print("\nRunning in testing mode (no block wait)")
     
-    # Load existing data
-    existing_data = load_existing_data(filename)
-    print(f"\nLoaded {len(existing_data)} existing rounds")
-    
-    # Get existing round numbers
-    existing_rounds = {item['round_number'] for item in existing_data if 'round_number' in item}
-    
     # Scrape data from both pages
     print("\n=== SCRAPING DATA ===")
     main_page_draws = scrape_main_page_draws()
-    stats_winners = scrape_stats_page_winners()
+    stats_data = scrape_stats_page_winners()  # Now returns dict with overview_stats and winners_by_round
+    
+    stats_winners = stats_data.get('winners_by_round', {})
+    overview_stats = stats_data.get('overview_stats', {})
+    
+    # Save overview stats to separate file
+    if overview_stats:
+        overview_filename = '/home/lotteryAPI/overview_stats.json'
+        with open(overview_filename, 'w', encoding='utf-8') as f:
+            json.dump(overview_stats, f, indent=2, ensure_ascii=False)
+        print(f"Saved overview stats to {overview_filename}")
     
     # Filter valid draws
     valid_draws = [d for d in main_page_draws if validate_draw_data(d)]
